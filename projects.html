@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>Projects | Shift Creator Space</title>
+</head>
+<body>
+    <nav>
+        <a href="/">Back to home</a> |
+        <a href="projects.html">Projects</a> |
+        <a href="creators.html">Creators</a>
+    </nav>
+    <h1>Projects</h1>
+    <form role="search" onsubmit="return false">
+        <label for="search">Search projects</label>
+        <input type="search" id="search" placeholder="Search projects">
+    </form>
+    <div id="projects">
+    <div>
+        <a href="project.html?id=1"><img src="Assets/create.jpg" alt="Project 1" width="200" height="200"></a>
+        <p><a href="project.html?id=1">Project 1</a></p>
+    </div>
+    <div>
+        <a href="project.html?id=2"><img src="Assets/ideate.png" alt="Project 2" width="200" height="200"></a>
+        <p><a href="project.html?id=2">Project 2</a></p>
+    </div>
+    <div>
+        <a href="project.html?id=3"><img src="Assets/elevate.png" alt="Project 3" width="200" height="200"></a>
+        <p><a href="project.html?id=3">Project 3</a></p>
+    </div>
+    </div>
+    <p id="no-results" hidden>No projects found.</p>
+    <script type="module" src="js/portal/projects.js"></script>
+</body>
+</html>

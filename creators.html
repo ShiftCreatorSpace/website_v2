@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>Creators | Shift Creator Space</title>
+    <link rel="stylesheet" href="css/portal.css" />
+</head>
+<body>
+    <nav>
+        <a href="/">Back to home</a> |
+        <a href="projects.html">Projects</a> |
+        <a href="creators.html">Creators</a>
+    </nav>
+    <h1>Creators</h1>
+    <form role="search" onsubmit="return false">
+        <label for="search">Search creators</label>
+        <input type="search" id="search" placeholder="Search by name or major">
+    </form>
+    <ul class="cards" id="cards"></ul>
+    <p id="no-results" hidden>No creators found.</p>
+    <script type="module" src="js/portal/creators.js"></script>
+</body>
+</html>
